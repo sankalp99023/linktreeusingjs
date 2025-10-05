@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
 ## Getting Started
@@ -34,3 +35,7 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+=======
+# linktree-clone-js
+Purpose: A customizable Linktree-style profile page that allows users to showcase and share all their important links in one place.  Tech &amp; Features: Built with Next.js and Tailwind CSS, featuring dynamic routing, responsive UI, and easy link management.
+>>>>>>> d5ea064df6c8411049dd2efb0733c051c6b89729
